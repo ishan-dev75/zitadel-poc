@@ -1,0 +1,13 @@
+{
+  "name": "zitadel-poc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix Frontend\" \"npm run dev --prefix Backend\"",
+    "dev:frontend": "npm run dev --prefix Frontend",
+    "dev:backend": "npm run dev --prefix Backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
